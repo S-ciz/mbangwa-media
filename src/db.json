@@ -1,0 +1,65 @@
+{
+  "posts": [
+    {
+      "id": 1,
+      "slug": "art-of-cricket-commentary",
+      "title": "The Art of Cricket Commentary: Finding Your Voice",
+      "excerpt": "In my 15+ years behind the microphone, I've learned that great commentary isn't just about describing what's happening on the field—it's about bringing the emotion, context, and story to life for viewers around the world.",
+      "category": "Commentary",
+      "date": "Mar 15, 2024",
+      "readTime": "5 min",
+      "featured": true,
+      "image": "https://images.unsplash.com/photo-1515378791036-0648a3ef77b2?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": 2,
+      "slug": "zimbabwe-cricket-resilience",
+      "title": "Zimbabwe Cricket: A Journey of Resilience and Hope",
+      "excerpt": "Reflecting on my playing days with Zimbabwe, exploring the ups and downs of the nation's cricket journey while emphasizing its unbreakable spirit.",
+      "category": "Cricket Analysis",
+      "date": "Mar 10, 2024",
+      "readTime": "7 min",
+      "image": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": 3,
+      "slug": "breaking-into-sports-broadcasting",
+      "title": "Breaking Into Sports Broadcasting: Lessons from the Commentary Box",
+      "excerpt": "The challenging yet rewarding transition from professional cricketer to broadcaster, offering insights for aspiring commentators.",
+      "category": "Media Training",
+      "date": "Mar 5, 2024",
+      "readTime": "6 min",
+      "image": "https://images.pexels.com/photos/28828001/pexels-photo-28828001.jpeg"
+    },
+    {
+      "id": 4,
+      "slug": "evolution-of-t20-commentary",
+      "title": "The Evolution of T20 Cricket and Its Impact on Commentary",
+      "excerpt": "How T20's fast-paced format has transformed commentary approaches and required stylistic adaptations.",
+      "category": "Cricket Analysis",
+      "date": "Feb 28, 2024",
+      "readTime": "8 min",
+      "image": "https://images.unsplash.com/photo-1485217988980-11786ced9454?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": 5,
+      "slug": "working-with-broadcasting-legends",
+      "title": "Working with Broadcasting Legends: What I've Learned",
+      "excerpt": "Lessons gained from collaborating with renowned cricket broadcasting personalities throughout my career.",
+      "category": "Behind the Scenes",
+      "date": "Feb 20, 2024",
+      "readTime": "6 min",
+      "image": "https://images.unsplash.com/photo-1472214103451-9374bd1c798e?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": 6,
+      "slug": "importance-of-preparation",
+      "title": "The Importance of Preparation: Research Makes Great Commentary",
+      "excerpt": "The best commentary moments often come from hours of preparation you never see. Here's how I prepare for every match and why it matters.",
+      "category": "Commentary",
+      "date": "Feb 15, 2024",
+      "readTime": "5 min",
+      "image": "https://images.unsplash.com/photo-1517511620798-cec17d428bc0?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80"
+    }
+  ]
+}
